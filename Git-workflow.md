@@ -1,9 +1,10 @@
 Git workflow
-Начало:
+
+**Начало:**
 $ git checkout -b {branch} develop
 Switched to a new branch "{branch}"
 
-Окончание - мерж в девелоп:
+**Окончание - мерж в девелоп:**
 $ git fetch origin
 $ git rebase origin/develop
 Current branch {branch} is up to date.
